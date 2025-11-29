@@ -1,0 +1,3 @@
+[submodule "syftbox-sdk"]
+	path = syftbox-sdk
+	url = git@github.com:OpenMined/syftbox-sdk.git
